@@ -1,0 +1,33 @@
+Converting variables in Python
+int() "Integer"
+float() "Decimal"
+bool "Boolean True or False"
+str() 	"String"
+
++= Augmented assignment 
+
+
+Comparison operators
+
+> greater
+>= greater than equal
+< less than
+<= less than equal
+== equivalent
+!= not equal to
+
+
+3 Logical operators
+
+print(price > 10 and price < 30)
+
+and (both are true)
+or (at least one expression is true)
+not (not equal)
+
+36:38
+
+Get value from user
+input()
+syntax for saving input value inside variables
+var = input("")
